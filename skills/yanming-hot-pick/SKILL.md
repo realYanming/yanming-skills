@@ -10,7 +10,7 @@ description: "Score, prioritize, and route content topic candidates into multi-p
 ## 职责边界
 
 - 只做：候选打分排序、常青/时效权重判定、来源三分型、一鱼多吃载体路由、3 条硬拦截核对、成片方向交接。
-- 不做：抓取新闻源、撰写成稿（交 `yanming-voice-zh`）、生成 3:4 流量封面图（交 `yanming-cover-system`）、生成长文封面或信息图（交 `yanming-editorial-visual-system`）。
+- 不做：抓取新闻源、起草母稿与多平台拆解（交 `yanming-content-repurpose`）、正文去 AI 味终审（交 `yanming-voice-zh`）、生成 3:4 流量封面图（交 `yanming-cover-system`）、生成长文封面或信息图（交 `yanming-editorial-visual-system`）。
 
 ## 输入约定（解耦优先）
 
@@ -75,6 +75,7 @@ description: "Score, prioritize, and route content topic candidates into multi-p
 1. **打分排序表**：标注权重模式、五维分、加权总分、判级与主载体。
 2. **选中条目成片方向**：`source_type`、一鱼多吃拆法、标题方向、封面方向、0–3 秒/首段钩子、主体结构。
 3. **3 条硬拦截核对与下游交接**：逐项确认拦截结果，并标注下游对应 Skill：
-   - 撰写或去 AI 味改稿 → `yanming-voice-zh`
+   - 写母稿、一鱼多吃拆解与防重复包装 → `yanming-content-repurpose`
+   - 正文去 AI 味改写与红线扫描 → `yanming-voice-zh`
    - 3:4 信息流高点击流量封面 → `yanming-cover-system`
    - 长文封面、正文插图、3:4 干货贴图卡片 → `yanming-editorial-visual-system`

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yanming Content Repurpose"
+  short_description: "母稿起草、一鱼多吃多平台改写与封面标题开头防重复包装引擎"
+  default_prompt: "Use $yanming-content-repurpose to turn this approved topic and notes into one master draft, repurpose it for my target platforms, and provide 3 non-repetitive packaging sets."

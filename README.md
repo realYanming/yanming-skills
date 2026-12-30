@@ -1,66 +1,99 @@
 # yanming-skills
 
-面向「产品设计 × AI 工作流 × Vibe Coding」创作者的 4 环自媒体与视觉 Skill 套件。
+面向「产品设计 × AI 工作流 × Vibe Coding」创作者的 7 Skill 工作流套件，由「自媒体运营 5 环」与「产品设计 2 环」组成。
 
-这套仓库按「通用引擎 + 默认个人预设」组织。你可以直接按默认配置跑通全流程，也可以只替换定位、语气覆写或品牌主色，把它套到自己的账号体系里。所有 Skill 均遵循标准 Agent Skills 目录格式，兼容 Orca、Antigravity、Claude Code、Codex、WorkBuddy 与 `npx skills`。
+这套仓库按「通用方法论引擎 + 默认可覆盖预设」组织。你可以直接按默认配置跑通两条主线，也可以只替换个人定位、语气覆写、品牌主色或产品形态，把它套到自己的工作体系里。所有 Skill 均遵循标准 Agent Skills 目录格式，兼容 Orca、Antigravity、Claude Code、Codex、WorkBuddy 与 `npx skills`。
 
-## 包含的 4 个 Skill
+## 包含的 7 个 Skill
+
+### 一、自媒体运营链路（5 个）
 
 | 环节 | Skill | 职责 | 内置脚本 |
 |---|---|---|---|
 | 1. 选题与分流 | [yanming-hot-pick](skills/yanming-hot-pick/SKILL.md) | 候选池五维打分、常青权重豁免、来源三分型、一鱼多吃载体路由与 3 条硬拦截 | 无 |
-| 2. 写作与去 AI 味 | [yanming-voice-zh](skills/yanming-voice-zh/SKILL.md) | 中文去 AI 味规范、5 类体裁微调矩阵、7 步改写流程与发布前 30 秒自检 | `scripts/style_guard.py` |
-| 3. 信息流高点击封面 | [yanming-cover-system](skills/yanming-cover-system/SKILL.md) | 精确 3:4 社交封面系统、5 种真人/无真人构图、默认酸性绿预设与安全区校验 | `scripts/validate_cover.py` |
-| 4. 长文与编辑视觉 | [yanming-editorial-visual-system](skills/yanming-editorial-visual-system/SKILL.md) | 跨平台文章头图、正文插图、干货信息图与 3:4 贴图卡片、响应式构图重排 | `scripts/validate_visual.py` |
+| 2. 母稿与多平台拆解 | [yanming-content-repurpose](skills/yanming-content-repurpose/SKILL.md) | 事实账本锁定、精炼母稿起草、长文/X Thread/3:4 贴图页纲/60 秒口播分镜拆解与防重复包装 | 无 |
+| 3. 去 AI 味与红线审校 | [yanming-voice-zh](skills/yanming-voice-zh/SKILL.md) | 中文去 AI 味规范、5 类体裁微调矩阵、7 步改写流程与发布前 30 秒自检 | `scripts/style_guard.py` |
+| 4. 信息流高点击封面 | [yanming-cover-system](skills/yanming-cover-system/SKILL.md) | 精确 3:4 社交封面系统、5 种真人与 2 种无真人构图、默认酸性绿预设与安全区校验 | `scripts/validate_cover.py` |
+| 5. 长文与编辑视觉 | [yanming-editorial-visual-system](skills/yanming-editorial-visual-system/SKILL.md) | 跨平台文章头图、正文插图、干货信息图与 3:4 贴图卡片、响应式构图重排 | `scripts/validate_visual.py` |
 
-## 4 环工作流
+### 二、产品设计链路（2 个）
+
+| 环节 | Skill | 职责 | 内置脚本 |
+|---|---|---|---|
+| 1. 开工前 1 页纸定锚 | [yanming-product-spec](skills/yanming-product-spec/SKILL.md) | 单一问题收口、Must/Later/Never 与 Non-Goals 防膨胀、7 类边界态状态机与验收清单 | `scripts/validate_spec.py` |
+| 2. 交付前界面走查 | [yanming-ui-craft-qa](skills/yanming-ui-craft-qa/SKILL.md) | 12 年 UI/UX 视角走查、10 大 AI 套壳病灶拦截、6 维度 100 分制与 P0/P1/P2 精确改法 | 无 |
+
+## 全景协作流程图
 
 ```text
-候选素材 / 闪念 / 实战复盘
+【链路 A：自媒体运营 5 环】
+候选素材 / 闪念 / 产品复盘
         │
         ▼
-[1] yanming-hot-pick
-    五维打分（含常青权重豁免）+ 来源三分型 + 一鱼多吃载体路由 + 3 条硬拦截
+[1] yanming-hot-pick            五维打分（含常青权重豁免）+ 来源三分型 + 载体路由 + 3 条硬拦截
         │
         ▼
-[2] yanming-voice-zh
-    按目标体裁撰写与去 AI 味改写 → style_guard.py 自动扫描红线
+[2] yanming-content-repurpose   事实账本 + 精炼母稿 → 拆长文 / Thread / 3:4 页纲 / 60s 分镜 + 防重复包装
         │
-        ├───────────────────────────────────────┐
-        ▼                                       ▼
-[3] yanming-cover-system                [4] yanming-editorial-visual-system
-    3:4 信息流高点击封面                    长文封面 / 正文插图 / 3:4 干货贴图
-    validate_cover.py 校验                  validate_visual.py 校验
+        ▼
+[3] yanming-voice-zh            正文去 AI 味改写 → style_guard.py 自动扫雷
+        │
+        ├───────────────────────────────────────────┐
+        ▼                                           ▼
+[4] yanming-cover-system                    [5] yanming-editorial-visual-system
+    3:4 信息流高点击封面                        长文头图 / 正文插图 / 3:4 干货贴图
+    validate_cover.py 校验                      validate_visual.py 校验
+
+
+【链路 B：产品设计 2 环】
+模糊想法 / 旧项目重构
+        │
+        ▼
+[1] yanming-product-spec        1 页纸 MVP 规格 + Non-Goals + 7 类边界态 → validate_spec.py 校验
+        │
+        ▼
+    （编码实现与本地运行）
+        │
+        ▼
+[2] yanming-ui-craft-qa         10 大套壳闸门 + 6 维度 100 分走查（≥80 且零 Hard Fail 放行）
+        │
+        └─────────▶（成品上线复盘，可直接作为实战素材回流链路 A）
 ```
 
 更完整的上下游输入输出交接与本机软链同步方式，见 [docs/workflow-map.md](docs/workflow-map.md)。
 
-## 两套视觉 Skill 的分工边界
+## 选型速查表
 
-选视觉 Skill 时，先看内容目的，再看比例和平台。
+按你手头正在做的事直接选对应 Skill：
 
-| 对比维度 | `yanming-cover-system` | `yanming-editorial-visual-system` |
+| 当前场景 | 先用哪个 Skill | 备注 |
 |---|---|---|
-| 核心目的 | 信息流停留与点击，建立高辨识度封面视觉锤 | 辅助长文阅读、解释概念结构、沉淀系列视觉 |
-| 典型资产 | 小红书 / 抖音 / 视频号 3:4 流量封面 | X Article / 公众号头图、正文插图、对比/流程图、3:4 干货贴图 |
-| 画幅策略 | 严格精确 3:4（默认 1080×1440 px） | 多比例响应式重排（5:2 / 2.35:1 / 16:10 / 16:9 / 1:1 / 4:5 / 3:4） |
-| 3:4 归属 | 信息流高点击封面（真人出镜或巨物视觉锤 + 笔刷大字） | 干货信息图、观点贴图卡片、正文竖版结构图 |
-| 默认色彩 | 酸性绿 `#B7FF00` + 干净白 + 深蓝黑（允许显式覆写主色） | 3 套可选 `style_lock` 预设（杂志编辑 / 工程蓝图 / 暗底精密仪器） |
-| 信息密度 | 极低，1 秒读清 1 个强钩子 | 低到中低，讲清 1 个观点或 1 组结构关系 |
-| 校验脚本 | `validate_cover.py`（PNG/JPEG/WebP + 动态安全区） | `validate_visual.py`（PNG/JPEG/WebP + 预设与比例容差校验） |
+| 有一堆热点、闪念或复盘想法，拿不准先做哪条 | `yanming-hot-pick` | 给出分数、判级、主载体与 3 条硬拦截结果 |
+| 选题已定，要把笔记变成母稿并一鱼多吃拆到多平台 | `yanming-content-repurpose` | 输出母稿、多平台版本、视觉插槽与 3 组防重复包装 |
+| 已有中文初稿或 AI 草稿，想去掉 AI 腔和油腻句式 | `yanming-voice-zh` | 配合 `style_guard.py` 扫描违禁句式与标点红线 |
+| 要做小红书 / 抖音 / 视频号 3:4 高点击流量封面 | `yanming-cover-system` | 强调 1 秒缩略图视觉锤，默认酸性绿 `#B7FF00`（可覆写） |
+| 要做公众号/X 头图、正文插图、对比图或 3:4 干货贴图 | `yanming-editorial-visual-system` | 3 套 `style_lock` 预设，多比例响应式重排 |
+| 准备写一个新工具/插件/Demo，开工前想先收口需求 | `yanming-product-spec` | 用 1 页纸锁死 Non-Goals 与 7 类边界态，配合 `validate_spec.py` |
+| 页面或插件已经跑起来了，但一眼像粗糙 AI 模板 | `yanming-ui-craft-qa` | 先拦 10 大套壳病灶，再给精确到 px/色值/文案的改法 |
+
+### 两套视觉 Skill 的快速边界
+
+选视觉 Skill 时先看目的，再看比例：`yanming-cover-system` 专注信息流停留与点击（严格 3:4 视觉锤封面）；`yanming-editorial-visual-system` 专注长文阅读、概念结构解释与 3:4 干货贴图卡片（覆盖 5:2 / 2.35:1 / 16:10 / 1:1 / 3:4 响应式重排）。
 
 ## 安装指南
 
 ### 方式一：使用 `npx skills`（推荐）
 
-一行命令安装全部 4 个 Skill，或只挑需要的单个 Skill：
+一行命令安装全部 7 个 Skill，或按需安装单个 Skill：
 
 ```bash
-# 安装全部
+# 安装全部 7 个 Skill
 npx skills add realYanming/yanming-skills
 
 # 按需安装单个 Skill
-npx skills add realYanming/yanming-skills --skill yanming-voice-zh
+npx skills add realYanming/yanming-skills --skill yanming-content-repurpose
+npx skills add realYanming/yanming-skills --skill yanming-product-spec
+npx skills add realYanming/yanming-skills --skill yanming-ui-craft-qa
 ```
 
 ### 方式二：Git 克隆 + 本机软链（主力自用推荐）
@@ -71,33 +104,25 @@ npx skills add realYanming/yanming-skills --skill yanming-voice-zh
 git clone https://github.com/realYanming/yanming-skills.git ~/src/yanming-skills
 ```
 
-按你使用的客户端执行对应软链（以 `yanming-voice-zh` 为例，4 个 Skill 可用循环批量建立）：
+按你使用的客户端执行对应软链（循环批量覆盖全部 7 个 Skill）：
 
 ```bash
 REPO="$HOME/src/yanming-skills/skills"
+SKILLS=(
+  yanming-hot-pick
+  yanming-content-repurpose
+  yanming-voice-zh
+  yanming-cover-system
+  yanming-editorial-visual-system
+  yanming-product-spec
+  yanming-ui-craft-qa
+)
 
-# 通用 Agent 目录（Orca / Antigravity 等）
-mkdir -p ~/.agents/skills
-for s in yanming-hot-pick yanming-voice-zh yanming-cover-system yanming-editorial-visual-system; do
-  ln -sfn "$REPO/$s" "$HOME/.agents/skills/$s"
-done
-
-# Codex
-mkdir -p ~/.codex/skills
-for s in yanming-hot-pick yanming-voice-zh yanming-cover-system yanming-editorial-visual-system; do
-  ln -sfn "$REPO/$s" "$HOME/.codex/skills/$s"
-done
-
-# Claude Code
-mkdir -p ~/.claude/skills
-for s in yanming-hot-pick yanming-voice-zh yanming-cover-system yanming-editorial-visual-system; do
-  ln -sfn "$REPO/$s" "$HOME/.claude/skills/$s"
-done
-
-# WorkBuddy
-mkdir -p ~/.workbuddy/skills
-for s in yanming-hot-pick yanming-voice-zh yanming-cover-system yanming-editorial-visual-system; do
-  ln -sfn "$REPO/$s" "$HOME/.workbuddy/skills/$s"
+for dir in "$HOME/.agents/skills" "$HOME/.codex/skills" "$HOME/.claude/skills" "$HOME/.workbuddy/skills"; do
+  mkdir -p "$dir"
+  for s in "${SKILLS[@]}"; do
+    ln -sfn "$REPO/$s" "$dir/$s"
+  done
 done
 ```
 
@@ -105,7 +130,7 @@ done
 
 ## 零依赖本地校验脚本
 
-3 个校验脚本均仅依赖 Python 3 标准库，无需安装任何第三方包：
+仓库内置 4 个校验脚本，均仅依赖 Python 3 标准库，无需安装任何第三方包：
 
 ```bash
 # 1. 中文去 AI 味、标点红线与段落节奏检查
@@ -116,6 +141,9 @@ python3 skills/yanming-cover-system/scripts/validate_cover.py path/to/cover.png
 
 # 3. 跨平台文章封面与插图比例、预设与布局族检查（支持 PNG / JPEG / WebP）
 python3 skills/yanming-editorial-visual-system/scripts/validate_visual.py path/to/hero.png --preset x_article
+
+# 4. 1 页纸 MVP 规格完整性、核心状态机覆盖与未填占位符检查
+python3 skills/yanming-product-spec/scripts/validate_spec.py path/to/spec.md --json
 ```
 
 ## 目录结构
@@ -129,9 +157,12 @@ yanming-skills/
 │   └── workflow-map.md
 └── skills/
     ├── yanming-hot-pick/
+    ├── yanming-content-repurpose/
     ├── yanming-voice-zh/
     ├── yanming-cover-system/
-    └── yanming-editorial-visual-system/
+    ├── yanming-editorial-visual-system/
+    ├── yanming-product-spec/
+    └── yanming-ui-craft-qa/
 ```
 
 ## 开源协议

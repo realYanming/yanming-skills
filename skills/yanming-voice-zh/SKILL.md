@@ -5,7 +5,7 @@ description: "Write, rewrite, and audit Chinese creator content to eliminate AI-
 
 # Yanming Voice ZH
 
-把中文成稿写得像一个活生生的人在说话，而不是模型交的作业。本 Skill 由「通用中文去 AI 味引擎」与「默认个人覆写段」组成，可直接使用，也可替换定位覆写到其他账号。
+把中文成稿写得像一个活生生的人在说话，而不是模型交的作业。本 Skill 由「通用中文去 AI 味引擎」与「默认个人覆写段」组成，承接 `yanming-hot-pick` 的单篇成稿或 `yanming-content-repurpose` 拆解后的多平台草稿做语言定稿与红线扫描，不替代上游的母稿结构拆解与多平台分发。
 
 ## 6 条编辑底层原则
 
