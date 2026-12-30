@@ -10,7 +10,7 @@ description: "Run a 12-year UI/UX designer-grade craft audit and rework pass on 
 ## 职责边界
 
 - **只做**：运行态截图、预览页或前端代码的界面走查、反廉价套壳拦截、6 维度 100 分制打分、P0/P1/P2 精确改法清单与按需前端细节修订。
-- **不做**：开工前的产品边界与功能裁剪（上游交 `yanming-product-spec`）、社媒 3:4 流量封面图（交 `yanming-cover-system`）、长文头图或编辑信息图（交 `yanming-editorial-visual-system`）。
+- **不做**：开工前的产品边界与功能裁剪（上游交 `yanming-product-spec`）、上线前的商店包装与首发物料（下游交 `yanming-launch-kit`）、社媒 3:4 流量封面图（交 `yanming-cover-system`）、长文头图或编辑信息图（交 `yanming-editorial-visual-system`）。
 
 ## 输入约定（解耦优先）
 
@@ -77,4 +77,4 @@ description: "Run a 12-year UI/UX designer-grade craft audit and rework pass on 
 
 **反空话铁律**：每一条问题必须写全 4 项：**具体位置 + 问题现象 + 为什么伤体验 + 精确可执行改法**（必须落到具体 `px`、色值、字号/字重、文案改写或状态定义），严禁只写「建议优化排版」「提升视觉层次」类空话。
 
-若用户要求直接改代码，按 P0 → P1 → P2 顺序修改，并在改完后对照原清单逐条复测截图。
+若用户要求直接改代码，按 P0 → P1 → P2 顺序修改，并在改完后对照原清单逐条复测截图。走查放行后，可移交 `yanming-launch-kit` 整理 README、商店页、卖点截图与首发帖。

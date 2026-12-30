@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yanming Launch Kit"
+  short_description: "独立产品发布物料、商店包装、5 张卖点截图分镜与多平台首发帖"
+  default_prompt: "Use $yanming-launch-kit to extract verified product facts from this repo and build a complete launch pack with positioning, store/README copy, 5 screenshot shots, a 25s demo outline, and launch posts."

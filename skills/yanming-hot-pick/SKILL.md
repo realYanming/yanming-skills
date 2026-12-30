@@ -24,7 +24,7 @@ description: "Score, prioritize, and route content topic candidates into multi-p
 
 - **创作者定位**：12 年经验 UI/UX 设计师，聚焦 AI 工作流、产品判断与 Vibe Coding。
 - **目标受众**：设计师、独立开发者、看重审美与效率工具的产品人。
-- **默认阈值**：`PROMOTE_SCORE = 70`（A 档晋升）、`BACKUP_SCORE = 50`（50–69 进 B 档备选）、`HOT_WINDOW_HOURS = 72`、`SAME_TOPIC_GAP_HOURS = 72`、`SAME_TOOL_MAX_PER_MONTH = 3`。
+- **默认阈值**：`PROMOTE_SCORE = 70`（A 档晋升）、`BACKUP_SCORE = 50`（50–69 进 B 档备选）、`HOT_WINDOW_HOURS = 72`、`SAME_TOPIC_GAP_HOURS = 72`、`SAME_TOOL_MAX_PER_MONTH = 3`。上述阈值与常青/时效占比均可直接采纳 `yanming-content-retro` 周期复盘给出的调参建议。
 
 ## 核心流程
 

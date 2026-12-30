@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yanming Content Retro"
+  short_description: "发布数据四维交叉归因、小样本防误判与上游选题视觉策略反哺"
+  default_prompt: "Use $yanming-content-retro to analyze my publishing log with analyze_retro.py, flag low-sample groups, and output next-cycle actions and yanming-hot-pick tuning recommendations."
