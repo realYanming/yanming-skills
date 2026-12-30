@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yanming Editorial Visual System"
+  short_description: "跨平台文章封面、正文插图、3:4 干货贴图与响应式构图系统，内置 validate_visual.py"
+  default_prompt: "Use $yanming-editorial-visual-system to build an output_spec, select a style_lock preset, and produce responsive article visuals."

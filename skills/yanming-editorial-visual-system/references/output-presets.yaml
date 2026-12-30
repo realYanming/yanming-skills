@@ -1,0 +1,194 @@
+version: 2
+
+resolution_priority:
+  - explicit_dimensions
+  - explicit_aspect_ratio
+  - platform_preset
+  - asset_type_default
+
+defaults:
+  article_cover: article_hero
+  inline_illustration: editorial_landscape
+  editorial_infographic: editorial_landscape
+
+platform_presets:
+  x_article: article_hero
+  wechat_article: wechat_cover
+  blog: article_hero
+  newsletter: article_hero
+  substack: article_hero
+  xhs_card: portrait_3_4
+  wechat_card: portrait_3_4
+
+presets:
+  article_hero:
+    asset_type: article_cover
+    aspect_ratio: "5:2"
+    target_size: "1500x600"
+    layout_family: panoramic
+    information_density: low
+    safe_area:
+      top: "8%"
+      bottom: "8%"
+      left: "6%"
+      right: "6%"
+    usage:
+      - X Article
+      - Blog hero
+      - Newsletter header
+      - Substack header
+      - General article cover
+
+  wechat_cover:
+    asset_type: article_cover
+    aspect_ratio: "2.35:1"
+    target_size: "900x383"
+    layout_family: panoramic
+    information_density: low
+    safe_area:
+      top: "8%"
+      bottom: "8%"
+      left: "7%"
+      right: "7%"
+    usage:
+      - WeChat article cover
+
+  editorial_landscape:
+    asset_type: inline_illustration
+    aspect_ratio: "16:10"
+    target_size: "1600x1000"
+    layout_family: landscape
+    information_density: medium_low
+    safe_area:
+      top: "7%"
+      bottom: "7%"
+      left: "6%"
+      right: "6%"
+    usage:
+      - Article illustration
+      - Concept illustration
+      - Editorial infographic
+
+  standard_wide:
+    asset_type: inline_illustration
+    aspect_ratio: "16:9"
+    target_size: "1600x900"
+    layout_family: landscape
+    information_density: medium_low
+    safe_area:
+      top: "7%"
+      bottom: "7%"
+      left: "6%"
+      right: "6%"
+    usage:
+      - Blog illustration
+      - Video article preview
+      - Presentation insert
+
+  editorial_square:
+    asset_type: editorial_infographic
+    aspect_ratio: "1:1"
+    target_size: "1080x1080"
+    layout_family: square
+    information_density: medium_low
+    safe_area:
+      top: "8%"
+      bottom: "8%"
+      left: "8%"
+      right: "8%"
+    usage:
+      - Social card
+      - Quote card
+      - Content summary
+
+  portrait_editorial:
+    asset_type: editorial_infographic
+    aspect_ratio: "4:5"
+    target_size: "1080x1350"
+    layout_family: portrait
+    information_density: medium_low
+    safe_area:
+      top: "7%"
+      bottom: "9%"
+      left: "8%"
+      right: "8%"
+    usage:
+      - Mobile editorial card
+      - Social infographic
+
+  portrait_3_4:
+    asset_type: editorial_infographic
+    aspect_ratio: "3:4"
+    target_size: "1080x1440"
+    layout_family: portrait
+    information_density: medium_low
+    safe_area:
+      top: "7%"
+      bottom: "9%"
+      left: "8%"
+      right: "8%"
+    usage:
+      - Xiaohongshu knowledge card
+      - WeChat vertical editorial card
+      - Vertical structured infographic
+
+layout_families:
+  panoramic:
+    ratio_range: "ratio >= 2.3"
+    title_lines_max: 4
+    recommended_structure:
+      - title_left_visual_right
+      - visual_left_title_right
+    content_rules:
+      - one_primary_visual
+      - one_optional_supporting_line
+      - no_dense_bottom_bar
+
+  landscape:
+    ratio_range: "1.45 <= ratio < 2.3"
+    title_lines_max: 3
+    recommended_structure:
+      - split_layout
+      - stacked_hybrid
+      - three_to_five_cards
+    content_rules:
+      - support_structured_explanation
+      - keep_one_clear_reading_path
+
+  square:
+    ratio_range: "0.9 <= ratio < 1.45"
+    title_lines_max: 3
+    recommended_structure:
+      - title_top_visual_middle_conclusion_bottom
+    content_rules:
+      - reduce_horizontal_comparisons
+      - stack_or_grid_cards
+
+  portrait:
+    ratio_range: "ratio < 0.9"
+    title_lines_max: 4
+    recommended_structure:
+      - title_top_vertical_stack
+    content_rules:
+      - no_side_by_side_hero_layout
+      - three_to_four_cards_max
+
+output_spec_schema:
+  required:
+    - asset_type
+    - aspect_ratio
+    - target_size
+    - layout_family
+    - safe_area
+    - information_density
+  optional:
+    - platform
+    - title_lines
+    - crop_risk
+    - text_rendering_strategy
+
+conflict_rules:
+  dimensions_vs_ratio: "Use the ratio derived from explicit dimensions and report the mismatch."
+  explicit_ratio_vs_platform: "Use the explicit ratio."
+  unknown_platform: "Use the asset-type default; do not create a permanent platform binding."
+  ratio_change: "Recompose semantic elements; never adapt by crop alone."

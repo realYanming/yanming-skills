@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+  <rect width="1080" height="1440" fill="#0B1014"/>
+  <rect x="72" y="96" width="936" height="1164" fill="#071B35" stroke="#B7FF00" stroke-width="6" stroke-dasharray="24 16"/>
+  <rect x="72" y="96" width="936" height="420" fill="#B7FF00" fill-opacity="0.12" stroke="#B7FF00" stroke-width="3"/>
+  <rect x="0" y="1260" width="1080" height="180" fill="#FF4D4F" fill-opacity="0.22"/>
+  <line x1="540" y1="0" x2="540" y2="1440" stroke="#F8FAF7" stroke-opacity="0.32" stroke-width="2"/>
+  <line x1="0" y1="720" x2="1080" y2="720" stroke="#F8FAF7" stroke-opacity="0.32" stroke-width="2"/>
+  <text x="96" y="160" fill="#B7FF00" font-family="Arial, sans-serif" font-size="40" font-weight="700">TITLE-SAFE REGION</text>
+  <text x="96" y="1220" fill="#F8FAF7" font-family="Arial, sans-serif" font-size="28">Keep face, hands, proof and title inside the dashed frame</text>
+  <text x="96" y="1360" fill="#FFB3B3" font-family="Arial, sans-serif" font-size="34" font-weight="700">BOTTOM PROTECTED AREA — 180 PX</text>
+  <text x="806" y="70" fill="#8E9AA6" font-family="Arial, sans-serif" font-size="24">1080 × 1440</text>
+</svg>

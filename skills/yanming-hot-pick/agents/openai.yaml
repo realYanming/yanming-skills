@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yanming Hot Pick"
+  short_description: "热点与原创选题五维打分、常青权重豁免与一鱼多吃载体路由"
+  default_prompt: "Use $yanming-hot-pick to score my topic candidates, check the 3 hard gates, and route the winners into carrier plans."

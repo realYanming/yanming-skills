@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yanming Cover System"
+  short_description: "3:4 高点击社交封面系统，支持真人与无真人巨物构图、默认酸性绿可覆写与 PNG/JPEG/WebP 校验"
+  default_prompt: "Use $yanming-cover-system to design or generate an exact 3:4 high-impact social cover and validate it with validate_cover.py."
