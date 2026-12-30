@@ -1,4 +1,0 @@
-interface:
-  display_name: "Yanming Product Spec"
-  short_description: "开工前 1 页纸 MVP 规格定锚、Non-Goals 防膨胀与 7 类边界态校验"
-  default_prompt: "Use $yanming-product-spec to turn my product idea into a crisp one-page MVP spec with Non-Goals, 7 edge states, and acceptance criteria, then validate it with validate_spec.py."

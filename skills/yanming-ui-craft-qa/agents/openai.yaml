@@ -1,4 +1,0 @@
-interface:
-  display_name: "Yanming UI Craft QA"
-  short_description: "12 年 UI/UX 视角界面走查、反 AI 套壳闸门与精确 P0/P1/P2 修复清单"
-  default_prompt: "Use $yanming-ui-craft-qa to audit this UI against the anti-slop gate and 6-dimension 100-point rubric, then output an actionable P0/P1/P2 fix list with exact px, color, and copy specs."
